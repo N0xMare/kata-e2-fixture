@@ -16,6 +16,7 @@ sh bin/linekit --list | --version | --help
 |-----------|--------------------------------------------------------------------|
 | `count`   | print the number of input lines                                    |
 | `number`  | prefix each line with its number and a separator (`-s SEP`, default a tab) |
+| `reverse` | output all input lines in reverse order                             |
 | `squeeze` | replace each run of blank lines with one empty line                |
 | `trim`    | remove leading and trailing blanks (spaces and tabs) from each line |
 
